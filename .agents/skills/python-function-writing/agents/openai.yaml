@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Function Writing"
+  short_description: "Write cohesive, maintainable Python functions"
+  default_prompt: "Use $python-function-writing to write or refactor a Python function with clear structure and error handling."
