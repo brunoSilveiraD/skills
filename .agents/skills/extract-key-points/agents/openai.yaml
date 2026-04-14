@@ -1,0 +1,4 @@
+version: 1
+display_name: Extract Raw Math Material
+short_description: Extract structured raw material from exact-science texts and save it as JSON.
+default_prompt: Read the provided exact-science text, extract the content that matters for future question generation, build the JSON payload, and save it in questoes-brutas.
