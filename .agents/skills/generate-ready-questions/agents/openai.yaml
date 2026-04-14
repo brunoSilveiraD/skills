@@ -1,0 +1,4 @@
+version: 1
+display_name: Generate Ready Questions
+short_description: Turn raw extracted math material into ready-to-solve questions.
+default_prompt: Read a raw JSON from questoes-brutas, create a coherent set of exact-science questions, and save the final JSON in questoes-prontas.
