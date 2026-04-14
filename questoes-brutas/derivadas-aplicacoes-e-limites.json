@@ -1,0 +1,119 @@
+{
+  "titulo": "Derivadas, aplicacoes economicas e limites",
+  "disciplina": "calculo",
+  "nivel_sugerido": "intermediario",
+  "trecho_fonte": "Resumo fornecido pelo usuario com revisao de derivadas, aplicacoes da derivada em economia e exercicios de limites e continuidade.",
+  "topicos_centrais": [
+    "regras de derivacao",
+    "derivadas de polinomios, quocientes e produtos",
+    "interpretacao de receita, custo e lucro marginal",
+    "calculo de limites por fatoracao",
+    "limites no infinito",
+    "limites exponenciais",
+    "continuidade e avaliacao por limite"
+  ],
+  "conceitos_fundamentais": [
+    "A derivada representa a taxa de variacao instantanea de uma funcao.",
+    "Em economia, a derivada de uma funcao de receita, custo ou lucro representa a quantidade marginal correspondente.",
+    "Receita e dada por preco vezes quantidade.",
+    "Lucro e dado por receita menos custo.",
+    "Em limites com indeterminacao 0/0, a simplificacao algebrica por fatoracao pode eliminar o fator responsavel pela indeterminacao.",
+    "Em limites no infinito de fracoes racionais com mesmo grau no numerador e denominador, o limite tende ao quociente dos coeficientes lideres.",
+    "Limites do tipo (1 + 1/n)^n podem ser relacionados ao numero e e a potencias dele por reescrita adequada."
+  ],
+  "formulas": [
+    "y=a -> y'=0",
+    "y=ax -> y'=a",
+    "y=ax^b -> y'=a*b*x^(b-1)",
+    "y=e^x -> y'=e^x",
+    "y=sen x -> y'=cos x",
+    "y=cos x -> y'=-sen x",
+    "y=ln x -> y'=1/x",
+    "y=f(x)*g(x) -> y'=f'(x)*g(x)+f(x)*g'(x)",
+    "y=f(x)/g(x) -> y'=(f'(x)*g(x)-f(x)*g'(x))/[g(x)]^2",
+    "y=f(g(x)) -> y'=f'(g(x))*g'(x)",
+    "R=p*q",
+    "L=R-C",
+    "R'(200)=200",
+    "C'(500)=15",
+    "L'(10)=15",
+    "lim(x->1) (x^2+2x-3)/(x^2-1)=2",
+    "lim(x->3) (x^2-2x-3)/(x^2-5x+6)=4",
+    "lim(x->infinito) (x^2-9x-4)/(x^2+8x+1)=1",
+    "lim(x->infinito) (3x^2+2x+7)/(2x+8)=infinito",
+    "lim(x->infinito) (1+1/(2x))^(4x)=e^2"
+  ],
+  "variaveis": [
+    {
+      "simbolo": "R",
+      "significado": "receita ou faturamento"
+    },
+    {
+      "simbolo": "C",
+      "significado": "custo"
+    },
+    {
+      "simbolo": "L",
+      "significado": "lucro"
+    },
+    {
+      "simbolo": "p",
+      "significado": "preco"
+    },
+    {
+      "simbolo": "q",
+      "significado": "quantidade"
+    },
+    {
+      "simbolo": "x",
+      "significado": "variavel independente usada em funcoes e limites"
+    },
+    {
+      "simbolo": "t",
+      "significado": "variavel usada no problema de velocidade"
+    }
+  ],
+  "procedimentos": [
+    "Identificar a regra de derivacao apropriada para a funcao dada.",
+    "Derivar termo a termo em polinomios.",
+    "Aplicar a regra do produto quando a funcao for um produto de duas expressoes.",
+    "Aplicar a regra do quociente quando a funcao for uma razao entre funcoes.",
+    "Aplicar a regra da cadeia quando houver composicao de funcoes.",
+    "Obter a funcao marginal derivando a funcao economica correspondente.",
+    "Substituir o valor pedido apos encontrar a derivada para calcular a grandeza marginal.",
+    "Montar a funcao lucro a partir de receita e custo antes de derivar.",
+    "Em limites racionais com 0/0, fatorar numerador e denominador, simplificar e so depois substituir.",
+    "Em limites no infinito, comparar os graus ou dividir pelos maiores expoentes para identificar o comportamento assintotico.",
+    "Reescrever limites exponenciais para relaciona-los com o limite fundamental que gera e."
+  ],
+  "pre_requisitos": [
+    "operacoes com polinomios",
+    "fatoracao de expressoes algebricas",
+    "manipulacao de fracoes algebricas",
+    "notacao de funcao e derivada",
+    "conhecimento basico de funcoes exponenciais e logaritmicas",
+    "interpretacao de problemas economicos simples"
+  ],
+  "armadilhas_comuns": [
+    "esquecer de reduzir o expoente em uma derivada de potencia",
+    "errar o sinal na derivada de cos x",
+    "confundir regra do produto com a derivada do produto dos derivados",
+    "esquecer de elevar o denominador ao quadrado na regra do quociente",
+    "substituir diretamente no limite antes de simplificar uma indeterminacao 0/0",
+    "concluir que todo limite no infinito de fracao racional e o quociente dos coeficientes lideres, mesmo quando os graus sao diferentes",
+    "derivar a receita ou o lucro sem antes montar corretamente a expressao a partir do enunciado",
+    "ignorar o significado da unidade em taxa marginal, expressa em reais por unidade"
+  ],
+  "ideias_de_questoes": [
+    "Derivar polinomios usando a regra da potencia.",
+    "Calcular a derivada de uma funcao racional usando a regra do quociente.",
+    "Calcular a derivada de um produto envolvendo funcao trigonometrica.",
+    "Identificar a regra de derivacao adequada para cada tipo de funcao.",
+    "Determinar receita marginal, custo marginal e lucro marginal em quantidades especificas.",
+    "Montar a funcao lucro a partir de preco, quantidade e custo e depois derivar.",
+    "Resolver limites com indeterminacao 0/0 por fatoracao.",
+    "Resolver limites no infinito de fracoes racionais comparando graus.",
+    "Interpretar o valor de um limite como tendencia de longo prazo.",
+    "Relacionar um limite exponencial com o numero e."
+  ]
+}

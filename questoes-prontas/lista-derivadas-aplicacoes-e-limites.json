@@ -1,0 +1,191 @@
+{
+  "titulo": "Lista de derivadas, aplicacoes e limites",
+  "disciplina": "calculo",
+  "nivel_sugerido": "intermediario",
+  "origem_arquivo": "derivadas-aplicacoes-e-limites.json",
+  "questoes": [
+    {
+      "id": 1,
+      "topico": "regras de derivacao",
+      "tipo": "dissertativa",
+      "enunciado": "Derive a funcao y=3x^5-4x^2+6x-8.",
+      "habilidades": [
+        "derivar polinomios termo a termo",
+        "aplicar a regra da potencia"
+      ],
+      "resposta_esperada": "y'=15x^4-8x+6.",
+      "dicas": [
+        "A derivada da constante e zero.",
+        "Em x^n, multiplique pelo expoente e reduza o expoente em uma unidade."
+      ]
+    },
+    {
+      "id": 2,
+      "topico": "regra do quociente",
+      "tipo": "dissertativa",
+      "enunciado": "Use a regra do quociente para derivar y=(2x+4)/(3x-1).",
+      "habilidades": [
+        "aplicar a regra do quociente",
+        "simplificar expressoes algebricas"
+      ],
+      "resposta_esperada": "y'=-14/(3x-1)^2.",
+      "dicas": [
+        "Considere f(x)=2x+4 e g(x)=3x-1.",
+        "Nao esqueca de que o denominador fica ao quadrado."
+      ]
+    },
+    {
+      "id": 3,
+      "topico": "regra do produto",
+      "tipo": "dissertativa",
+      "enunciado": "Derive y=4x sen x usando a regra do produto.",
+      "habilidades": [
+        "aplicar a regra do produto",
+        "usar derivadas trigonometricas"
+      ],
+      "resposta_esperada": "y'=4 sen x + 4x cos x.",
+      "dicas": [
+        "A derivada de 4x e 4.",
+        "A derivada de sen x e cos x."
+      ]
+    },
+    {
+      "id": 4,
+      "topico": "identificacao de regras",
+      "tipo": "conceitual",
+      "enunciado": "Associe cada funcao a regra principal de derivacao que deve ser usada primeiro: a) y=7x^4, b) y=e^x, c) y=ln x, d) y=f(x)g(x), e) y=f(g(x)).",
+      "habilidades": [
+        "reconhecer estruturas de funcoes",
+        "selecionar regras de derivacao"
+      ],
+      "resposta_esperada": "a) potencia, b) exponencial, c) logaritmica, d) produto, e) cadeia.",
+      "dicas": [
+        "Observe a forma da expressao antes de tentar derivar.",
+        "A composicao de funcoes indica uso da regra da cadeia."
+      ]
+    },
+    {
+      "id": 5,
+      "topico": "receita marginal",
+      "tipo": "aplicacao",
+      "enunciado": "Para R(x)=-2x^2+1000x, calcule a receita marginal em x=200.",
+      "habilidades": [
+        "derivar funcao quadratica",
+        "avaliar derivada em um ponto",
+        "interpretar grandeza marginal"
+      ],
+      "resposta_esperada": "R'(x)=-4x+1000, logo R'(200)=200 reais por unidade.",
+      "dicas": [
+        "A receita marginal e a derivada da funcao receita.",
+        "Substitua x=200 apenas depois de derivar."
+      ]
+    },
+    {
+      "id": 6,
+      "topico": "custo marginal",
+      "tipo": "aplicacao",
+      "enunciado": "Para C(x)=10000+5x+0,01x^2, calcule o custo marginal em x=500.",
+      "habilidades": [
+        "derivar polinomios",
+        "avaliar derivada em valor numerico",
+        "interpretar custo marginal"
+      ],
+      "resposta_esperada": "C'(x)=5+0,02x, logo C'(500)=15 reais por unidade.",
+      "dicas": [
+        "A derivada de 10000 e zero.",
+        "A derivada de 0,01x^2 e 0,02x."
+      ]
+    },
+    {
+      "id": 7,
+      "topico": "lucro marginal",
+      "tipo": "aplicacao",
+      "enunciado": "Sabendo que o custo e C=300+5q e o preco e p=80-3q, monte a funcao lucro L(q) e calcule o lucro marginal em q=10.",
+      "habilidades": [
+        "montar receita por preco vezes quantidade",
+        "montar funcao lucro",
+        "derivar e avaliar lucro marginal"
+      ],
+      "resposta_esperada": "R(q)=q(80-3q)=80q-3q^2. Logo L(q)=R-C=-3q^2+75q-300, entao L'(q)=-6q+75 e L'(10)=15 reais por unidade.",
+      "dicas": [
+        "Primeiro calcule a receita R=pq.",
+        "Depois use L=R-C."
+      ]
+    },
+    {
+      "id": 8,
+      "topico": "limite com fatoracao",
+      "tipo": "dissertativa",
+      "enunciado": "Calcule lim(x->1) (x^2+2x-3)/(x^2-1).",
+      "habilidades": [
+        "fatorar numerador e denominador",
+        "resolver indeterminacao 0/0"
+      ],
+      "resposta_esperada": "Fatorando, (x^2+2x-3)=(x-1)(x+3) e (x^2-1)=(x-1)(x+1). Apos simplificar, o limite vale 2.",
+      "dicas": [
+        "Substituir x=1 logo no inicio gera 0/0.",
+        "Simplifique o fator comum antes de calcular o limite."
+      ]
+    },
+    {
+      "id": 9,
+      "topico": "limite com fatoracao",
+      "tipo": "dissertativa",
+      "enunciado": "Calcule lim(x->3) (x^2-2x-3)/(x^2-5x+6).",
+      "habilidades": [
+        "fatorar trinomios",
+        "resolver limites com indeterminacao"
+      ],
+      "resposta_esperada": "Fatorando, (x^2-2x-3)=(x-3)(x+1) e (x^2-5x+6)=(x-3)(x-2). Apos simplificar, o limite vale 4.",
+      "dicas": [
+        "Verifique se numerador e denominador possuem o fator x-3.",
+        "So substitua x=3 no final."
+      ]
+    },
+    {
+      "id": 10,
+      "topico": "limites no infinito",
+      "tipo": "conceitual",
+      "enunciado": "Calcule lim(x->infinito) (x^2-9x-4)/(x^2+8x+1) e explique por que esse resultado ocorre.",
+      "habilidades": [
+        "comparar graus de polinomios",
+        "interpretar limite no infinito"
+      ],
+      "resposta_esperada": "O limite vale 1, pois numerador e denominador tem o mesmo grau e o resultado tende ao quociente entre os coeficientes lideres, 1/1.",
+      "dicas": [
+        "Observe apenas os termos dominantes quando x cresce sem limite.",
+        "Os termos de grau menor perdem relevancia."
+      ]
+    },
+    {
+      "id": 11,
+      "topico": "limites no infinito",
+      "tipo": "dissertativa",
+      "enunciado": "Determine lim(x->infinito) (3x^2+2x+7)/(2x+8).",
+      "habilidades": [
+        "comparar crescimento de polinomios",
+        "identificar divergencia para infinito"
+      ],
+      "resposta_esperada": "O limite diverge para infinito, pois o grau do numerador e maior que o do denominador e a fracao se comporta como (3x^2)/(2x)=(3/2)x.",
+      "dicas": [
+        "Compare os graus do numerador e do denominador.",
+        "Se o numerador cresce mais rapido, a fracao pode crescer sem limite."
+      ]
+    },
+    {
+      "id": 12,
+      "topico": "limite exponencial",
+      "tipo": "conceitual",
+      "enunciado": "Use o limite fundamental que define e para calcular lim(x->infinito) (1+1/(2x))^(4x).",
+      "habilidades": [
+        "reconhecer padrao associado ao numero e",
+        "reescrever expoente e base"
+      ],
+      "resposta_esperada": "Como (1+1/(2x))^(4x)=[(1+1/(2x))^(2x)]^2 e (1+1/(2x))^(2x) tende a e, o limite total vale e^2.",
+      "dicas": [
+        "Tente escrever a expressao como uma potencia de algo que tende a e.",
+        "Observe que 4x=2(2x)."
+      ]
+    }
+  ]
+}
